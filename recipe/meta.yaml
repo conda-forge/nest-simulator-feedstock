@@ -1,5 +1,5 @@
 {% set name = "nest-simulator" %}
-{% set version = "3.10" %}
+{% set version = "3.11" %}
 {% set build = 0 %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/nest/{{ name }}/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: fd4def89c109e19d50e4630ab56bb9ddd4f15bf0ef735070189f0a83e2416a55
+  sha256: 1124dd5cbbfb4c4523f73530131f66893d95a68321792ba2183de2d329bdcd61
 
 build:
   number: {{ build }}
@@ -29,7 +29,7 @@ requirements:
     - {{ stdlib("c") }}
 
   host:
-    - cython <3.1.0  
+    - cython <3.1.0
     - gsl
     - hdf5 >=1.10,<1.15  # [osx]
     - hdf5 >=1.14       # [linux]
